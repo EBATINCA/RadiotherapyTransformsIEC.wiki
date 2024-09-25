@@ -7,7 +7,7 @@
 
 # Beam Limiting Device or Delineator system:
 ![4](https://github.com/user-attachments/assets/68044603-73a3-483a-b6a4-8ba2784cdb1d)
-TODO: GIF
+![2024-05-21 11-52-37](https://github.com/user-attachments/assets/08cfbc77-17f0-49bc-ad66-cc3af1b096bf)
 
 # Wedge Filter system:
 ![6](https://github.com/user-attachments/assets/677b8e7b-33b5-4e38-9cdf-5a03987eee86)
@@ -18,12 +18,11 @@ TODO: GIF
 # Patient Support system:
 ## Please note that, in these animated images, the "camera" is attached to the patient reference system (DICOM CT), and not to the fixed reference system Xf, Yf, Zf (i.e. the treatment room). Thus, couch rotations are visualized as if the room were moving away from the 'patient at rest', while in reality, the patient would be moving with respect to the room.
 ![8](https://github.com/user-attachments/assets/d75930cc-93d3-4940-b40b-6190641f2a96)
-TODO: GIF
+![2024-05-21 12-48-23](https://github.com/user-attachments/assets/37ec3e71-d326-4b19-b397-9ab15b8813ca)
 
 # Table top eccentric system, Table top System:
 ## Please note that, in these animated images, the "camera" is attached to the patient reference system (DICOM CT), and not to the fixed reference system Xf, Yf, Zf (i.e. the treatment room). Thus, couch rotations are visualized as if the room were moving away from the 'patient at rest', while in reality, the patient would be moving with respect to the room.
-TODO: GIF
 ![11](https://github.com/user-attachments/assets/0544963a-4a7a-4a40-a931-d4d0b7e7f862)
-TODO: GIF
-TODO: GIF
-TODO: GIF
+![2024-05-21 11-53-23](https://github.com/user-attachments/assets/f91c22eb-f393-4286-8975-3a8c166a09c9)
+![2024-05-21 11-51-01](https://github.com/user-attachments/assets/759169bc-a952-4797-bce7-f3c10d506f91)
+![2024-05-21 11-50-32](https://github.com/user-attachments/assets/e06e3b2f-3394-4fd3-af88-7b3ef9dd1266)
