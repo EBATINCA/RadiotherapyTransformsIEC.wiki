@@ -3,7 +3,7 @@
 
 # Gantry system:
 ![2](https://github.com/user-attachments/assets/18b1b1cb-c01a-48ea-b92f-80db08cb2bcd)
-TODO: GIF
+![2024-05-2111-49-34-ezgif com-optimize](https://github.com/user-attachments/assets/12b8f1f0-7714-43ae-a77c-9774c51117a9)
 
 # Beam Limiting Device or Delineator system:
 ![4](https://github.com/user-attachments/assets/68044603-73a3-483a-b6a4-8ba2784cdb1d)
