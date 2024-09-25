@@ -1,3 +1,7 @@
+See also:
+- https://github.com/SlicerRt/SlicerRtDoc/blob/master/technical/CoordinateSystemsAndTransformations.pdf
+- https://github.com/SlicerRt/SlicerRtDoc/blob/master/technical/IEC%2061217-2002_CoordinateSystemsDiagram_HiRes.png
+
 # Fixed system
 ![1](https://github.com/user-attachments/assets/503b7d12-8cc1-4fa8-98c0-540fcaf338ec)
 
