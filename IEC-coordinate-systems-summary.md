@@ -22,6 +22,7 @@
 
 # Table top eccentric system, Table top System:
 ## Please note that, in these animated images, the "camera" is attached to the patient reference system (DICOM CT), and not to the fixed reference system Xf, Yf, Zf (i.e. the treatment room). Thus, couch rotations are visualized as if the room were moving away from the 'patient at rest', while in reality, the patient would be moving with respect to the room.
+![Screenshot_22-5-2024_91712_](https://github.com/user-attachments/assets/87216944-e2df-4b40-a54c-38b1154051d1)
 ![11](https://github.com/user-attachments/assets/0544963a-4a7a-4a40-a931-d4d0b7e7f862)
 ![2024-05-21 11-53-23](https://github.com/user-attachments/assets/f91c22eb-f393-4286-8975-3a8c166a09c9)
 ![2024-05-21 11-51-01](https://github.com/user-attachments/assets/759169bc-a952-4797-bce7-f3c10d506f91)
